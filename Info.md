@@ -1,3 +1,10 @@
+## Post-build
+
+```sh
+lxc file pull ubu18/root/tomatoware/arm-soft-mmc.tgz .
+scp arm-soft-mmc.tgz router:/mnt/dist/
+```
+
 ## Updating buildroot + uclibc
 
 These don't necessarily need to be updated together, but unless you use the pre-packaged versions in buildroot, you'll need to edit both each time you update one or the other.
