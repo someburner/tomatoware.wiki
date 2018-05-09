@@ -1,6 +1,17 @@
 ## Post-build
 
 ```sh
+ssh router
+cd /mnt && rm -f dist/arm-soft-mmc.tgz
+cd /opt/etc
+unlink profile && mv profile.opt profile
+
+## check to make sure on opt
+ssh router
+env
+```
+
+```sh
 lxc file pull ubu18/root/tomatoware/arm-soft-mmc.tgz .
 scp arm-soft-mmc.tgz router:/mnt/dist/
 ```
