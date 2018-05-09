@@ -1,8 +1,18 @@
 **autoconf**: http://ftp.gnu.org/gnu/autoconf/?C=M;O=D
 
+**automake**: http://ftp.gnu.org/gnu/automake/?C=M;O=D
+
 **bash**: http://ftp.gnu.org/gnu/bash/?C=M;O=D
 
+**binutils**: http://ftp.gnu.org/gnu/binutils/?C=M;O=D
+
+**bison**: http://ftp.gnu.org/gnu/bison/?C=M;O=D
+
 **boost**: https://www.boost.org/
+
+**bzip2**: http://lbzip2.org/download
+
+**check**: https://sourceforge.net/projects/check/files/check/
 
 **wget**: http://ftp.gnu.org/gnu/wget/?C=M;O=D
 
