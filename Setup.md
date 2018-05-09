@@ -37,10 +37,20 @@ if [[ -d $prefix/home ]]; then
 	mv $prefix/home $backup_prefix/home
 fi
 
+if [[ -d $prefix/bin/go ]]; then
+	echo "moving bin/go from $_pref to $backup_prefix";
+	[[ -d $backup_prefix/$prefix-go ]] && echo "$backup_prefix/$prefix-go exists, remove or rename it" && exit 1;
+	mv $prefix/bin/go $backup_prefix/$prefix-go
+fi
+
+if [[ -d $prefix/go ]]; then
+	echo "moving go workdir from $_pref to $backup_prefix";
+	mv $prefix/go $backup_prefix/$prefix-gowork
+fi
+
 echo "Removing all files/folders in $_pref";
-cd $prefix
-rm -rf ./*
 cd /
+rm -rf $prefix/*
 rm -f $prefix/.*
 
 echo "Extracting arm-soft-$_pref.tgz to $prefix"
@@ -60,8 +70,27 @@ if [[ -f $backup_prefix/profile ]]; then
 	cp -f $backup_prefix/profile $prefix/etc/profile
 fi
 
+if [[ -d $backup_prefix/$prefix-go ]]; then
+	echo "Restoring go install";
+	mv $backup_prefix/$prefix-go $prefix/bin/go
+fi
+
+if [[ -d $backup_prefix/$prefix-gowork ]]; then
+	echo "Restoring go work directory";
+	mv $backup_prefix/$prefix-gowork $prefix/go
+fi
+
 #cp -f $backup_prefix/profile profile
 
+cd /opt/etc
+mv profile profile.opt
+! [[ $? -eq 0 ]] && echo "profile DNE?" && exit 1;
+if ! [[ -f profile ]]; then
+	ln -s /mmc/etc/profile profile
+else
+	echo "/opt/etc/profile could not be moved";
+	exit 1;
+fi
 #cd /opt/etc
 #mv profile profile.opt
 #ln -s $prefix/etc/profile profile
