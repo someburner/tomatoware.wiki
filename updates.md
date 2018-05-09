@@ -1,6 +1,10 @@
+**autoconf**: http://ftp.gnu.org/gnu/autoconf/?C=M;O=D
+
+**bash**: http://ftp.gnu.org/gnu/bash/?C=M;O=D
+
 **boost**: https://www.boost.org/
 
-**wget**: ftp://ftp.gnu.org/gnu/wget
+**wget**: http://ftp.gnu.org/gnu/wget/?C=M;O=D
 
 **file**: ftp://ftp.astron.com/pub/file
 
