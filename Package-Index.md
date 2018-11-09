@@ -15,6 +15,7 @@
 | lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
 | libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
 | libtins | ? | [github](https://github.com/mfontanini/libtins) |
+| ncurses | 6.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/ncurses/?C=M;O=D) |
 | openssl | 1.0.2p | [openssl.org](https://www.openssl.org/source/) |
 | sqlite | 3250300 | [sqlite.org](https://www.sqlite.org/download.html) |
 | unrar | 5.6.8 | [github](https://github.com/pmachapman/unrar) |
