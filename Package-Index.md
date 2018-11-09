@@ -11,9 +11,11 @@
 | curl | 7.62.0 | [haxx.se](https://curl.haxx.se/download.html) |
 | file | 5.35 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
 | git | 2.19.1 | [kernel.org](https://mirrors.edge.kernel.org/pub/software/scm/git/) |
+| gnutuls | 3.6.4 | [gnutls.org](https://gnutls.org/download.html) |
 | lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
 | libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
 | libtins | ? | [github](https://github.com/mfontanini/libtins) |
+| openssl | 1.0.2p | [openssl.org](https://www.openssl.org/source/) |
 | sqlite | 3250300 | [sqlite.org](https://www.sqlite.org/download.html) |
 | unrar | 5.6.8 | [github](https://github.com/pmachapman/unrar) |
 | wget | 1.19.5 | [ftp.gnu.org](http://ftp.gnu.org/gnu/wget/?C=M;O=D) |
