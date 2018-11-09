@@ -15,6 +15,7 @@
 | libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
 | libtins | ? | [github](https://github.com/mfontanini/libtins) |
 | sqlite | 3250300 | [sqlite.org](https://www.sqlite.org/download.html) |
+| unrar | 5.6.8 | [github](https://github.com/pmachapman/unrar) |
 | wget | 1.19.5 | [ftp.gnu.org](http://ftp.gnu.org/gnu/wget/?C=M;O=D) |
 
 ### TODO
