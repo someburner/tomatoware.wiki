@@ -4,7 +4,7 @@
 | automake | 1.61.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/automake/?C=M;O=D) |
 | bash | 4.4.18 | [ftp.gnu.org](https://ftp.gnu.org/gnu/bash/?C=M;O=D) |
 | binutils | 2.31.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/binutils/?C=M;O=D) |
-| bison | 3.0.4 | [ftp.gnu.org](http://ftp.gnu.org/gnu/bison/?C=M;O=D) |
+| bison | 3.2.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/bison/?C=M;O=D) |
 | boost | 1.67.0 | [boost.org](https://www.boost.org/) |
 | check | 0.10.0 | [sourceforge](https://sourceforge.net/projects/check/files/check/) |
 | cmake | 3.12.4 | [cmake.org](https://cmake.org/download/) |
