@@ -14,14 +14,16 @@
 
 **check**: https://sourceforge.net/projects/check/files/check/
 
+**file**: ftp://ftp.astron.com/pub/file
+
 **git**: https://mirrors.edge.kernel.org/pub/software/scm/git/
 
-**wget**: http://ftp.gnu.org/gnu/wget/?C=M;O=D
-
-**file**: ftp://ftp.astron.com/pub/file
+**libtins**: https://github.com/mfontanini/libtins
 
 **pcap**: https://github.com/the-tcpdump-group/libpcap
 
 **tcpdump**: https://github.com/the-tcpdump-group/tcpdump
 
-**libtins**: https://github.com/mfontanini/libtins
+**sqlite**: https://www.sqlite.org/download.html
+
+**wget**: http://ftp.gnu.org/gnu/wget/?C=M;O=D
