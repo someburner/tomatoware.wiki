@@ -14,6 +14,8 @@
 
 **check**: https://sourceforge.net/projects/check/files/check/
 
+**cmake**: https://cmake.org/download/
+
 **curl**: https://curl.haxx.se/download.html
 
 **file**: ftp://ftp.astron.com/pub/file
