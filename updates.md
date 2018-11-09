@@ -14,6 +14,8 @@
 
 **check**: https://sourceforge.net/projects/check/files/check/
 
+**curl**: https://curl.haxx.se/download.html
+
 **file**: ftp://ftp.astron.com/pub/file
 
 **git**: https://mirrors.edge.kernel.org/pub/software/scm/git/
