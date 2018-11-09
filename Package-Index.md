@@ -5,7 +5,8 @@
 | bash | 4.4.18 | [ftp.gnu.org](https://ftp.gnu.org/gnu/bash/?C=M;O=D) |
 | binutils | 2.31.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/binutils/?C=M;O=D) |
 | bison | 3.2.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/bison/?C=M;O=D) |
-| boost | 1.67.0 | [boost.org](https://www.boost.org/) |
+| boost | 1.68.0 | [boost.org](https://www.boost.org/) |
+| buildroot | 2018.08 | [buildroot.org](https://buildroot.org/download.html) |
 | check | 0.10.0 | [sourceforge](https://sourceforge.net/projects/check/files/check/) |
 | cmake | 3.12.4 | [cmake.org](https://cmake.org/download/) |
 | curl | 7.62.0 | [haxx.se](https://curl.haxx.se/download.html) |
