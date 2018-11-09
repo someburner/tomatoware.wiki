@@ -1,0 +1,22 @@
+| Package Name | Version | Download Link |
+| :---         |  :---:  |     :---:     |
+| autoconf | 2.69 | [ftp.gnu.org](http://ftp.gnu.org/gnu/autoconf/?C=M;O=D) |
+| automake | 1.61.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/automake/?C=M;O=D) |
+| bash | 4.4.18 | [ftp.gnu.org](https://ftp.gnu.org/gnu/bash/?C=M;O=D) |
+| binutils | 2.31.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/binutils/?C=M;O=D) |
+| bison | 3.0.4 | [ftp.gnu.org](http://ftp.gnu.org/gnu/bison/?C=M;O=D) |
+| boost | 1.67.0 | [boost.org](https://www.boost.org/) |
+| check | 0.10.0 | [sourceforge](https://sourceforge.net/projects/check/files/check/) |
+| cmake | 3.12.4 | [cmake.org](https://cmake.org/download/) |
+| curl | 7.62.0 | [haxx.se](https://curl.haxx.se/download.html) |
+| file | 5.33 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
+| git | 2.19.1 | [kernel.org](https://mirrors.edge.kernel.org/pub/software/scm/git/) |
+| lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
+| libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
+| libtins | ? | [github](https://github.com/mfontanini/libtins) |
+| sqlite | 3250300 | [sqlite.org](https://www.sqlite.org/download.html) |
+| wget | 1.19.5 | [ftp.gnu.org](http://ftp.gnu.org/gnu/wget/?C=M;O=D) |
+
+### TODO
+
+* **tcpdump**: https://github.com/the-tcpdump-group/tcpdump
