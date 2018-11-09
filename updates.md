@@ -14,6 +14,8 @@
 
 **check**: https://sourceforge.net/projects/check/files/check/
 
+**git**: https://mirrors.edge.kernel.org/pub/software/scm/git/
+
 **wget**: http://ftp.gnu.org/gnu/wget/?C=M;O=D
 
 **file**: ftp://ftp.astron.com/pub/file
