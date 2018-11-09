@@ -9,7 +9,7 @@
 | check | 0.10.0 | [sourceforge](https://sourceforge.net/projects/check/files/check/) |
 | cmake | 3.12.4 | [cmake.org](https://cmake.org/download/) |
 | curl | 7.62.0 | [haxx.se](https://curl.haxx.se/download.html) |
-| file | 5.33 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
+| file | 5.35 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
 | git | 2.19.1 | [kernel.org](https://mirrors.edge.kernel.org/pub/software/scm/git/) |
 | lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
 | libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
