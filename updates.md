@@ -20,6 +20,8 @@
 
 **git**: https://mirrors.edge.kernel.org/pub/software/scm/git/
 
+**libpcap**: https://github.com/the-tcpdump-group/libpcap
+
 **libtins**: https://github.com/mfontanini/libtins
 
 **pcap**: https://github.com/the-tcpdump-group/libpcap
