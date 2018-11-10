@@ -11,6 +11,9 @@
 | cmake | 3.12.4 | [cmake.org](https://cmake.org/download/) |
 | coreutils | 8.25.0 | [ftp.gnu.org](https://ftp.gnu.org/pub/gnu/coreutils/?C=M;O=D) |
 | curl | 7.62.0 | [haxx.se](https://curl.haxx.se/download.html) |
+| diffutils | 3.6 | [ftp.gnu.org](https://ftp.gnu.org/gnu/diffutils/?C=M;O=D) |
+| distcc | 3.1 | [github](https://github.com/distcc/distcc/releases) |
+| expat | 2.2.5 | [github](https://github.com/libexpat/libexpat/releases) |
 | file | 5.35 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
 | git | 2.19.1 | [kernel.org](https://mirrors.edge.kernel.org/pub/software/scm/git/) |
 | gnutuls | 3.6.4 | [gnutls.org](https://gnutls.org/download.html) |
