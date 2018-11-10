@@ -15,6 +15,8 @@
 | distcc | 3.1 | [github](https://github.com/distcc/distcc/releases) |
 | expat | 2.2.5 | [github](https://github.com/libexpat/libexpat/releases) |
 | file | 5.35 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
+| findutils | 4.5.19 | [ftp.gnu.org](https://ftp.gnu.org/gnu/findutils/?C=M;O=D) |
+| flex | 2.6.0 | [github](https://github.com/westes/flex/releases) |
 | git | 2.19.1 | [kernel.org](https://mirrors.edge.kernel.org/pub/software/scm/git/) |
 | gnutuls | 3.6.4 | [gnutls.org](https://gnutls.org/download.html) |
 | lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
