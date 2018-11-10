@@ -9,11 +9,13 @@
 | buildroot | 2018.08 | [buildroot.org](https://buildroot.org/download.html) |
 | check | 0.10.0 | [sourceforge](https://sourceforge.net/projects/check/files/check/) |
 | cmake | 3.12.4 | [cmake.org](https://cmake.org/download/) |
+| coreutils | 8.25.0 | [ftp.gnu.org](https://ftp.gnu.org/pub/gnu/coreutils/?C=M;O=D) |
 | curl | 7.62.0 | [haxx.se](https://curl.haxx.se/download.html) |
 | file | 5.35 | [ftp.astron.com](ftp://ftp.astron.com/pub/file) |
 | git | 2.19.1 | [kernel.org](https://mirrors.edge.kernel.org/pub/software/scm/git/) |
 | gnutuls | 3.6.4 | [gnutls.org](https://gnutls.org/download.html) |
 | lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
+| libiconv | 1.15 | [ftp.gnu.org](https://ftp.gnu.org/pub/gnu/libiconv/?C=M;O=D) |
 | libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
 | libtins | ? | [github](https://github.com/mfontanini/libtins) |
 | ncurses | 6.1 | [ftp.gnu.org](http://ftp.gnu.org/gnu/ncurses/?C=M;O=D) |
