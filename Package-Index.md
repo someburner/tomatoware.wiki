@@ -23,6 +23,9 @@
 | glib | 2.26.1 | ? |
 | gmp | 6.1.2 | [ftp.gnu.org](https://ftp.gnu.org/gnu/gmp/?C=M;O=D) |
 | gnutuls | 3.6.4 | [gnutls.org](https://gnutls.org/download.html) |
+| grep | 3.1 | [ftp.gnu.org](https://ftp.gnu.org/gnu/grep/?C=M;O=D) |
+| gzip | 1.9 | [ftp.gnu.org](https://ftp.gnu.org/gnu/gzip/?C=M;O=D) |
+| htop | 2.1.0 | [github](https://github.com/hishamhm/htop/releases) |
 | lbzip2 | 2.5 | [lbzip2.org](http://lbzip2.org/download) |
 | libiconv | 1.15 | [ftp.gnu.org](https://ftp.gnu.org/pub/gnu/libiconv/?C=M;O=D) |
 | libpcap | 6d000a6 | [github](https://github.com/the-tcpdump-group/libpcap) |
