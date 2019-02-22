@@ -7,6 +7,14 @@ Assumes install stuff goes onto `/mnt`, which should have room to hold at least 
 ```sh
 mkdir -p /mnt/dist
 mkdir -p /mnt/setup
+mkdir -p /mmc/home
+nano /mnt/setup/install-mmc.sh
+
+# copy/paste script from below
+
+chmod +x /mnt/setup/install-mmc.sh
+cd /mnt/setup
+./install-mmc.sh
 ```
 
 **setup/install-mmc.sh**:
